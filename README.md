@@ -8,9 +8,9 @@ kumpulan folder/file praktikum struktur data
 
 ### Identitas Mahasiswa
 
-- Nama: [Nama lengkap]
-- NIM: [NIM]
-- Kelas: [Kelas]
+- Nama: Muhammad Faisal Hadi
+- NIM: 250403010059
+- Kelas: A
 - Mata Kuliah: Struktur Data
 - Dosen Pengampu: Abdul Aziz, M.Kom.
 
