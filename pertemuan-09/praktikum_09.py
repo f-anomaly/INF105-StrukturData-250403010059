@@ -17,7 +17,6 @@ class BinaryTree:
     def __init__(self, root_data=None):
         self.root = TreeNode(root_data) if root_data is not None else None
 
-    # Properti Struktural
 
     def get_height(self, node):
         """Menghitung tinggi pohon berdasarkan jumlah edge."""
@@ -56,7 +55,6 @@ class BinaryTree:
             + self.count_leaves(node.right)
         )
 
-    # DFS Traversal
 
     def preorder_traversal(self, node, result=None):
         """Penelusuran NLR (Node -> Left -> Right)."""
@@ -97,7 +95,6 @@ class BinaryTree:
 
         return result
 
-    # BFS Traversal
 
     def level_order_traversal(self):
         """Penelusuran BFS menggunakan LinkedQueue kustom."""
@@ -121,8 +118,6 @@ class BinaryTree:
 
         return result
 
-
-# Rekonstruksi Binary Tree
 
 def build_tree_from_traversal(preorder_list, inorder_list):
     """Merekonstruksi Binary Tree dari Pre-Order dan In-Order."""
@@ -148,8 +143,6 @@ def build_tree_from_traversal(preorder_list, inorder_list):
     return root
 
 
-# Studi Kasus Ukuran Direktori
-
 def calculate_total_size(node):
     """Menghitung total ukuran direktori dengan Post-Order."""
 
@@ -162,20 +155,12 @@ def calculate_total_size(node):
     return node.data + left_size + right_size
 
 
-# Program Utama
-
 if __name__ == "__main__":
-
-    # Membangun Binary Tree utama
-
     tree = BinaryTree('A')
-
     tree.root.left = TreeNode('B')
     tree.root.right = TreeNode('C')
-
     tree.root.left.left = TreeNode('D')
     tree.root.left.right = TreeNode('E')
-
     tree.root.right.right = TreeNode('F')
 
     print("=== PROPERTI BINARY TREE ===")
@@ -191,8 +176,6 @@ if __name__ == "__main__":
     print("\n=== BFS TRAVERSAL ===")
     print("Level-Order:", tree.level_order_traversal())
 
-    # Studi kasus ukuran direktori
-
     directory = BinaryTree(0)
 
     directory.root.left = TreeNode(0)
@@ -204,29 +187,15 @@ if __name__ == "__main__":
     directory.root.right.left = TreeNode(15000)
 
     print("\n=== STUDI KASUS UKURAN DIREKTORI ===")
-    print(
-        "Total Ukuran Direktori:",
-        calculate_total_size(directory.root),
-        "KB"
-    )
-
-    # Rekonstruksi Binary Tree
+    print("Total Ukuran Direktori:", calculate_total_size(directory.root), "KB")
 
     pre_seq = ['A', 'B', 'D', 'E', 'C', 'F']
     in_seq = ['D', 'B', 'E', 'A', 'C', 'F']
 
-    reconstructed_root = build_tree_from_traversal(
-        pre_seq,
-        in_seq
-    )
+    reconstructed_root = build_tree_from_traversal(pre_seq, in_seq)
 
     reconstructed_tree = BinaryTree()
     reconstructed_tree.root = reconstructed_root
 
     print("\n=== REKONSTRUKSI BINARY TREE ===")
-    print(
-        "Hasil Post-Order:",
-        reconstructed_tree.postorder_traversal(
-            reconstructed_tree.root
-        )
-    )
+    print("Hasil Post-Order:", reconstructed_tree.postorder_traversal(reconstructed_tree.root))
