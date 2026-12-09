@@ -1,37 +1,36 @@
-# Prak-StrukturData
+Prak-StrukturData
 kumpulan folder/file praktikum struktur data
 
 
 
-# PRAKTIKUM 09
-## Konstruksi Binary Tree Kustom & Algoritma Traversal (DFS & BFS)
+PRAKTIKUM 09
+Konstruksi Binary Tree Kustom & Algoritma Traversal (DFS & BFS)
 
-### Identitas Mahasiswa
 
-- Nama: Muhammad Faisal Hadi
-- NIM: 250403010059
-- Kelas: A
-- Mata Kuliah: Struktur Data
-- Dosen Pengampu: Abdul Aziz, M.Kom.
 
----
+Nama: Muhammad Faisal Hadi
+NIM: 250403010059
+Kelas: A
+Mata Kuliah: Struktur Data
 
-### 1. Deskripsi Praktikum
+
+
+1. Deskripsi Praktikum
 
 Praktikum ini membahas implementasi struktur data Binary Tree
 secara kustom menggunakan Python.
 
 Implementasi mencakup:
-- TreeNode dan BinaryTree.
-- Perhitungan tinggi pohon.
-- Perhitungan jumlah seluruh node.
-- Perhitungan jumlah leaf.
-- DFS: Pre-Order, In-Order, Post-Order.
-- BFS: Level-Order menggunakan LinkedQueue.
-- Rekonstruksi Binary Tree dari Pre-Order dan In-Order.
-- Perhitungan total ukuran direktori menggunakan Post-Order.
+TreeNode dan BinaryTree.
+Perhitungan tinggi pohon.
+Perhitungan jumlah seluruh node.
+Perhitungan jumlah leaf.
+DFS: Pre-Order, In-Order, Post-Order.
+BFS: Level-Order menggunakan LinkedQueue.
+Rekonstruksi Binary Tree dari Pre-Order dan In-Order.
+Perhitungan total ukuran direktori menggunakan Post-Order.
 
-### 2. Struktur File
+2. Struktur File
 
 ```text
 pertemuan09/
@@ -41,53 +40,53 @@ pertemuan09/
 └── test_praktikum_09.py
 ```
 
-### 3. Hasil Eksekusi Program
+3. Hasil Eksekusi Program
 
 Hasil properti Binary Tree:
-- Tinggi Pohon: 2
-- Jumlah Node: 6
-- Jumlah Leaf: 3
+Tinggi Pohon: 2
+Jumlah Node: 6
+Jumlah Leaf: 3
 
 Hasil DFS:
-- Pre-Order: A, B, D, E, C, F
-- In-Order: D, B, E, A, C, F
-- Post-Order: D, E, B, F, C, A
+Pre-Order: A, B, D, E, C, F
+In-Order: D, B, E, A, C, F
+Post-Order: D, E, B, F, C, A
 
 Hasil BFS:
-- Level-Order: A, B, C, D, E, F
+Level-Order: A, B, C, D, E, F
 
 Hasil studi kasus:
-- Total ukuran direktori: 18.000 KB.
+Total ukuran direktori: 18.000 KB.
 
 Hasil rekonstruksi:
-- Post-Order: D, E, B, F, C, A.
+Post-Order: D, E, B, F, C, A.
 
-### 4. Hasil Pengujian Unit
+4. Hasil Pengujian Unit
 
 Perintah:
 python -m unittest -v test_praktikum_09.py
 
 Hasil:
-- test_structural_properties: OK
-- test_dfs_traversals: OK
-- test_bfs_traversal: OK
-- test_tree_reconstruction: OK
+test_structural_properties: OK
+test_dfs_traversals: OK
+test_bfs_traversal: OK
+test_tree_reconstruction: OK
 
-### 5. Dokumentasi Screenshot
+5. Dokumentasi Screenshot
 
-#### Screenshot 1 - Hasil Eksekusi Program
+Screenshot 1 - Hasil Eksekusi Program
 
 screenshot hasil praktikum_09.py
 ![alt text](<screenshot hasil praktikum_09.py.png>)
 
-#### Screenshot 2 - Hasil Pengujian Unit
+Screenshot 2 - Hasil Pengujian Unit
 
 screenshot hasil unittest
 ![alt text](<screenshot hasil unittest.png>)
 
-### 6. Pertanyaan Analisis
+6. Pertanyaan Analisis
 
-#### Pertanyaan 1
+Pertanyaan 1
 
 Berdasarkan struktur pohon yang dibangun, pohon tersebut
 termasuk kategori Binary Tree tidak beraturan (irregular
@@ -104,7 +103,7 @@ pada tingkat yang sama. Pohon tersebut juga bukan Skewed
 Binary Tree karena struktur pohon tidak hanya memiliki satu
 arah cabang.
 
-#### Pertanyaan 2
+Pertanyaan 2
 
 Penghitungan ukuran folder dan penghapusan direktori
 menggunakan Post-Order Traversal karena proses tersebut
@@ -121,7 +120,7 @@ Jika menggunakan Pre-Order, folder induk dikunjungi lebih
 dahulu sehingga berisiko menghapus direktori sebelum
 isinya selesai diproses.
 
-#### Pertanyaan 3
+Pertanyaan 3
 
 Binary Tree tidak selalu dapat direkonstruksi secara unik
 hanya menggunakan Pre-Order dan Post-Order.
@@ -150,9 +149,8 @@ Oleh karena itu, informasi Pre-Order dan Post-Order saja
 tidak selalu cukup untuk menentukan struktur Binary Tree
 secara unik.
 
----
 
-### 7. Kesimpulan
+7. Kesimpulan
 
 Praktikum ini menghasilkan implementasi Binary Tree kustom
 dengan tiga algoritma DFS dan satu algoritma BFS.
