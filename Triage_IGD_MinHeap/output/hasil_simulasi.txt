@@ -1,0 +1,70 @@
+
+HASIL SIMULASI ANTREAN TRIAGE IGD
+RS KANJURUHAN MEDIKA
+
+1. ARRAY MIN-HEAP AWAL
+
+Indeks 0 : Citra - Serangan Jantung (Level 1)
+Indeks 1 : Deni - Patah Tulang (Level 2)
+Indeks 2 : Fajar - Sesak Napas Berat (Level 1)
+Indeks 3 : Budi - Flu Ringan (Level 5)
+Indeks 4 : Eka - Luka Ringan (Level 4)
+Indeks 5 : Andi - Demam Tinggi (Level 3)
+
+
+2. HASIL PEEK NEXT PATIENT
+
+Citra - Serangan Jantung
+Level 1 | Kedatangan ke-3
+
+Pasien tetap berada di dalam antrean karena
+peek_next_patient() tidak menghapus elemen.
+
+
+3. URUTAN PASIEN YANG DILAYANI
+
+1. Citra - Serangan Jantung
+   Level 1 | Kedatangan ke-3
+
+2. Fajar - Sesak Napas Berat
+   Level 1 | Kedatangan ke-6
+
+
+4. SISA ANTREAN (ARRAY MIN-HEAP)
+
+Indeks 0 : Deni - Patah Tulang (Level 2)
+Indeks 1 : Eka - Luka Ringan (Level 4)
+Indeks 2 : Andi - Demam Tinggi (Level 3)
+Indeks 3 : Budi - Flu Ringan (Level 5)
+
+
+5. URUTAN PELAYANAN BERIKUTNYA
+
+1. Deni - Patah Tulang (Level 2)
+2. Andi - Demam Tinggi (Level 3)
+3. Eka - Luka Ringan (Level 4)
+4. Budi - Flu Ringan (Level 5)
+
+
+6. KESIMPULAN
+
+Min-Heap berhasil mengutamakan pasien berdasarkan
+tingkat keparahan.
+
+Pasien dengan level lebih kecil mendapatkan prioritas
+lebih tinggi.
+
+Jika dua pasien memiliki level yang sama, pasien
+yang datang lebih dahulu akan dilayani lebih dahulu.
+
+Citra dilayani sebelum Fajar karena keduanya memiliki
+Level 1, tetapi Citra datang lebih awal.
+
+Fitur peek_next_patient() dapat melihat pasien
+berikutnya tanpa menghapusnya dari antrean.
+
+Kompleksitas:
+- insert()             : O(log n)
+- extract_min()        : O(log n)
+- peek_next_patient()  : O(1)
+- display()            : O(n)
